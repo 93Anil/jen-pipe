@@ -1,18 +1,14 @@
 pipeline {
     agent any
 
+    environment {
+        PYTHON = 'C:\\Users\\hp\\AppData\\Local\\Programs\\Python\\Python315\\python.exe'
+    }
+
     stages {
-
-        stage('Checkout') {
+        stage('Check Python') {
             steps {
-                git branch: 'main',
-                url: 'https://github.com/93Anil/jen-pipe.git'
-            }
-        }
-
-        stage('Install Dependencies') {
-            steps {
-                bat '"%PYTHON%" -m pip install -r requirements.txt'
+                bat '"%PYTHON%" --version'
             }
         }
 
