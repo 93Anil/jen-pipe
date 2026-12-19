@@ -5,8 +5,8 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git branch: 'master',
-                url: ''
+                git branch: 'main',
+                url: 'https://github.com/93Anil/jen-pipe.git'
             }
         }
 
